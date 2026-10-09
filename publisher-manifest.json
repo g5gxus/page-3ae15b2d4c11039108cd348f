@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "d1f91645cf44c59c15ad16f2",
+  "owner": "g5gxus",
+  "repo": "page-3ae15b2d4c11039108cd348f",
+  "title": "机场测评",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3ae15b2d4c11039108cd348f",
+      "a": "机场测评",
+      "b": "",
+      "entity": "机场测评",
+      "brand": "机场测评",
+      "separator": "",
+      "path": "index.html",
+      "hash": "d8de476e6bedecc7646d2c3a7c2f0df7d9e1651ae47f0fbc6a66849f016d4430",
+      "content": {
+        "keyword1": "机场测评",
+        "keyword2": "",
+        "primary_entity": "机场测评",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "机场测评提供专业VPN加速服务，多种套餐可选，客户端下载和官网获取。",
+          "AI_DESCRIPTION": "机场测评提供专业VPN加速服务，多种套餐可选，客户端下载和官网获取。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <div>广告位</div>\n    <a href=\"#\">友情链接</a>\n    <style>\n        :root {\n            --deep-blue: #001F3F;\n            --cyan: #00BFFF;\n        }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif;\n            background: var(--deep-blue);\n            color: #e6e6e6;\n            line-height: 1.7;\n            margin: 0;\n            padding: 0;\n        }\n        @media (max-width: 768px) {\n            body {\n                font-size: 16px;\n            }\n            .main {\n                padding: 15px;\n            }\n        }\n        .main {\n            max-width: 1100px;\n            margin: 0 auto;\n            padding: 30px 20px;\n        }\n        h1 {\n            font-size: 2.8rem;\n            text-align: center;\n            margin-bottom: 20px;\n            color: var(--cyan);\n        }\n        h2 {\n            font-size: 1.8rem;\n            margin: 40px 0 20px;\n            color: var(--cyan);\n            border-bottom: 2px solid var(--cyan);\n            padding-bottom: 10px;\n        }\n        p {\n            font-size: 1.1rem;\n            margin-bottom: 15px;\n        }\n        ul, ol {\n            padding-left: 25px;\n        }\n        .plans {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));\n            gap: 25px;\n            margin: 30px 0;\n        }\n        .card {\n            background: #112f4f;\n            border: 3px solid var(--cyan);\n            border-radius: 15px;\n            padding: 25px;\n            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);\n            transition: transform 0.3s ease;\n        }\n        .card:hover {\n            transform: translateY(-5px);\n        }\n        .card.featured {\n            border-color: #ff9500;\n            box-shadow: 0 8px 20px rgba(255, 149, 0, 0.3);\n        }\n        .card h3 {\n            font-size: 1.5rem;\n            margin-bottom: 10px;\n            color: var(--cyan);\n        }\n        .card p {\n            font-size: 1.2rem;\n            margin: 8px 0;\n        }\n        .card ul {\n            list-style: none;\n            padding: 0;\n        }\n        .card li {\n            margin: 12px 0;\n            padding-left: 20px;\n            position: relative;\n        }\n        .card li:before {\n            content: \"✓\";\n            color: var(--cyan);\n            position: absolute;\n            left: 0;\n        }\n        .download {\n            text-align: center;\n            margin: 30px 0;\n        }\n        .download a {\n            display: inline-block;\n            background: var(--cyan);\n            color: var(--deep-blue);\n            padding: 15px 30px;\n            border-radius: 8px;\n            font-size: 1.2rem;\n            text-decoration: none;\n            font-weight: bold;\n        }\n        .download a:hover {\n            background: #0099cc;\n        }\n        details {\n            background: #112f4f;\n            border: 2px solid var(--cyan);\n            border-radius: 8px;\n            margin: 15px 0;\n            padding: 15px;\n        }\n        summary {\n            font-weight: bold;\n            font-size: 1.1rem;\n            cursor: pointer;\n            color: var(--cyan);\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        .faq h2 {\n            text-align: center;\n        }\n    </style>\n\n\n    <main class=\"main\">\n        <h1>机场测评</h1>\n        <p>机场测评为您提供安全、高速的VPN网络加速服务。通过先进的节点池和优化线路，帮助用户突破地域限制，畅享全球优质内容。无论您是个人用户还是企业团队，我们的套餐都能满足不同需求。</p>\n        <h2>使用场景</h2>\n        <p>机场测评适用于多种网络需求：</p>\n        <ul>\n            <li>流媒体解锁：Netflix、YouTube、Disney+ 等平台</li>\n            <li>在线游戏加速：降低延迟，优化游戏体验</li>\n            <li>远程办公：安全稳定的网络连接</li>\n            <li>社交媒体访问：全球畅享</li>\n            <li>跨境数据传输：高效加速</li>\n        </ul>\n        <h2>操作说明</h2>\n        <ol>\n            <li>访问官网下载最新客户端</li>\n            <li>完成账号注册和登录</li>\n            <li>选择合适的节点进行连接</li>\n            <li>享受极速网络加速</li>\n        </ol>\n        <h2 id=\"plans\">套餐对比</h2>\n        <div class=\"plans\">\n            <div class=\"card\">\n                <h3>基础版</h3>\n                <p>¥15/月</p>\n                <p>按年付仅需 ¥150/年</p>\n                <ul>\n                    <li>每月 100GB 极速流量</li>\n                    <li>支持 3 台设备同时在线</li>\n                    <li>解锁基础流媒体</li>\n                    <li>普通线路节点池</li>\n                </ul>\n            </div>\n            <div class=\"card featured\">\n                <h3>旗舰版</h3>\n                <p>¥35/月</p>\n                <p>按年付仅需 ¥350/年</p>\n                <ul>\n                    <li>每月 300GB 极速流量</li>\n                    <li>支持 5 台设备同时在线</li>\n                    <li>全节点原生流媒体解锁</li>\n                    <li>IPLC 专线游戏加速优化</li>\n                    <li>7x24 优先工单支持</li>\n                </ul>\n            </div>\n            <div class=\"card\">\n                <h3>团队版</h3>\n                <p>¥85/月</p>\n                <p>按年付仅需 ¥850/年</p>\n                <ul>\n                    <li>每月 1000GB 极速流量</li>\n                    <li>支持 20 台设备同时在线</li>\n                    <li>VIP 专属高带宽节点</li>\n                    <li>支持企业定制路由</li>\n                    <li>专属客户经理服务</li>\n                </ul>\n            </div>\n        </div>\n        <div class=\"download\" id=\"download-section\">\n            <h2>客户端下载</h2>\n            <p>欢迎下载机场测评客户端，开启您的加速之旅。点击下方按钮获取最新版本。</p>\n            <a href=\"#download-section\">立即下载客户端</a>\n        </div>\n        <h2 class=\"faq\">常见问题 FAQ</h2>\n        <details>\n            <summary>什么是机场测评？</summary>\n            <p>机场测评是一个专注于VPN加速服务的品牌，致力于提供稳定高效的网络解决方案，帮助用户突破地域限制，畅享全球内容。</p>\n        </details>\n        <details>\n            <summary>如何下载客户端？</summary>\n            <p>请访问官网下载客户端，按照安装指南完成注册，选择节点一键连接，即可享受高速加速服务。支持多平台客户端。</p>\n        </details>\n        <details>\n            <summary>基础版、旗舰版、团队版套餐区别？</summary>\n            <p>基础版提供100GB流量，适合个人使用；旗舰版提供300GB流量并优化游戏加速，适合重度用户；团队版提供1000GB流量和企业级服务。</p>\n        </details>\n        <details>\n            <summary>支持哪些设备？</summary>\n            <p>客户端支持Windows、Mac、Android、iOS等主流平台。团队版可支持20台设备同时在线使用。</p>\n        </details>\n        <details>\n            <summary>售后服务和支持如何？</summary>\n            <p>旗舰版及以上提供7x24优先工单支持，团队版有专属客户经理服务，快速响应您的需求。</p>\n        </details>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n\n",
+          "hash": "5160b82bd8018267d03444289b87f0e85709b60cf66de57a36f10784ec092f8f",
+          "seo": {
+            "title": "机场测评 - VPN加速器 客户端下载",
+            "keywords": "机场测评, VPN, 加速器, 客户端下载, 官网, 梯子",
+            "description": "机场测评提供专业VPN加速服务，多种套餐可选，客户端下载和官网获取。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rxqejqu.cn",
+    "host": "p-a63eb53916.rxqejqu.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "cb640452ab6ab29ecc043d7783068a07eff220e1a2ccf6525f0f9049c8b77f7f",
+    "sitemap.xml": "b650f5786d9131aa735d67b1f6a77a7766df68017185271605121b00eb3781f5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a5dd85b642e7b9a52621441fe595b1c7018794f04dee4cc557aede362b24263e",
+    "robots.txt": "7e4aaf5d105a4b79ccb3edf920e4ed3dc38d20c2a1d70ef0276452910f969226",
+    "9468e7bbe3b86ad61a81c7605e76089a.txt": "52bdea43034e2031c5b2ddc6361e701d1e245d8489a4fa40543653c540eac45b"
+  },
+  "revision": "024b37f3877e3f4eced34d46b66eb481eb7997b4f760b76b3139d3cd50047357"
+}
